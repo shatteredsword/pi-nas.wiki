@@ -3,7 +3,7 @@
 __Price:__ $55.00
 
 ## [Micro SD Card](https://slickdeals.net/deals/microsd/)
-![Micro SD Card](images/micro_sd.jpg)
+![Micro SD Card](https://raw.githubusercontent.com/shatteredsword/pi-nas/master/images/micro_sd.jpg)
 __Price:__ $7.49
 
 ## [Flirc Raspberry Pi 4 Case](https://flirc.tv/more/raspberry-pi-4-case)
