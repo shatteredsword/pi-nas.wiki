@@ -1,5 +1,5 @@
 ## [Raspberry Pi 4 Model B 4GB variant](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-4gb)
-![Raspberry Pi 4 Model B](images/RPi4.jpg)
+![Raspberry Pi 4 Model B](https://raw.githubusercontent.com/shatteredsword/pi-nas/master/images/RPi4.jpg)
 __Price:__ $55.00
 
 ## [Micro SD Card](https://slickdeals.net/deals/microsd/)
