@@ -17,3 +17,5 @@ https://www.spigotmc.org/wiki/spigot-installation/#linux
 https://github.com/Tiiffi/mcrcon
 
 https://www.cyberciti.biz/faq/creating-soft-link-or-symbolic-link/
+
+https://github.com/Rauks/Minecraft-RCON
