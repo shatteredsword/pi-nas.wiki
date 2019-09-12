@@ -15,3 +15,5 @@ https://blog.100tb.com/installing-and-updating-a-minecraft-server-on-ubuntu
 https://www.spigotmc.org/wiki/spigot-installation/#linux
 
 https://github.com/Tiiffi/mcrcon
+
+https://www.cyberciti.biz/faq/creating-soft-link-or-symbolic-link/
